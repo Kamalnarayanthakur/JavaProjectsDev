@@ -19,12 +19,10 @@ public class Usercontroller {
 	
 	@PostMapping("/adduser")
 	public String adduser(@RequestBody String entity) {
-		//TODO: process POST request
+		
 		
 		return entity;
 	}
-	
-	
 	
 
 }
