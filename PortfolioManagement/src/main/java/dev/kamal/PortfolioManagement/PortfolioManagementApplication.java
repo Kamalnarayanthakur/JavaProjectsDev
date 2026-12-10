@@ -11,4 +11,10 @@ public class PortfolioManagementApplication {
 		SpringApplication.run(PortfolioManagementApplication.class, args);
 	}
 
+
+	public static List<String> debugoutOutputs(){
+
+		String 
+	}
 }
+
